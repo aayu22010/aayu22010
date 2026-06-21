@@ -32,5 +32,5 @@
 * 🔍 **DeepDetect:** Developed a hybrid deep learning and Vision Transformer system to detect AI-generated images, achieving 95% accuracy.
 * 🚗 **ROS2 Autonomous Navigation:** Engineered a navigation controller for a differential drive robot with LIDAR obstacle avoidance and monocular visual servoing.
 
----
+----
 *If any of these projects catch your eye, feel free to check out their repositories below!*
