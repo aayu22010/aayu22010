@@ -1,18 +1,24 @@
-# Aayu Singh's GitHub Profile
+### 👋 Hi there, I'm Aayu Singh
 
-Welcome to my GitHub profile! I'm Aayu Singh, currently pursuing a B.Tech from Indraprastha Institute of Information Technology. Here you'll find a collection of my projects, contributions, and explorations in the world of technology.
+**About Me**
+* I am a B.Tech (CSAI) undergraduate at IIITD focused on Machine Learning, Data Analysis, and Automation. 
+* I enjoy leveraging my technical expertise to build innovative solutions, automate processes, and deliver actionable insights.
 
-## About Me
-I am passionate about leveraging technology to solve real-world problems and constantly seeking to learn and grow in the field. My interests span across various domains including software development, machine learning, data science, and more.
+**Tech Stack**
 
-## Projects
-Take a look at some of the projects I've been working on:
-1. **Rail Reservation Counter Program**: This program simulates a rail reservation counter where you can insert, update, delete, and display ticket details. It also handles passenger details..
-   - Technologies used: Python, MySQL.
-   - [git@github.com:aayu22010/Railway-Management-System.git](https://github.com/aayu22010/Railway-Management-System.git)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 
-## Get in Touch
-I'm always open to collaboration and discussions. Feel free to reach out to me:
-- LinkedIn: www.linkedin.com/in/aayu-singh-9b27a22a7
+**Highlighted Work**
 
-Thank you for visiting my GitHub profile! I look forward to connecting with you and exploring the world of technology together.
+* 💼 **Python Developer Intern @ Caelum Ventures:** Built asynchronous web scraping pipelines (Playwright, BeautifulSoup) and automated lead-generation data extraction workflows.
+* 🤖 **API Genius:** Built a Flask backend using Cohere LLMs and LangChain to autonomously discover APIs and generate integration code.
+* 🔍 **DeepDetect:** Developed a hybrid deep learning and Vision Transformer system to detect AI-generated images, achieving 95% accuracy.
+* 🚗 **ROS2 Autonomous Navigation:** Engineered a navigation controller for a differential drive robot with LIDAR obstacle avoidance and monocular visual servoing.
+
+---
+*If any of these projects catch your eye, feel free to check out their repositories below!*
